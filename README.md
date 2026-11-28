@@ -90,3 +90,18 @@ Improve the scalability of Java code that uses synchronized methods and statemen
 
 ### 513 | Flexible Constructor Bodies
 In the body of a constructor, allow statements to appear before an explicit constructor invocation, i.e., super(...) or this(...). Such statements cannot reference the object under construction, but they can initialize its fields and perform other safe computations. This change allows many constructors to be expressed more naturally. It also allows fields to be initialized before they become visible to other code in the class, such as methods called from a superclass constructor, thereby improving safety.
+
+### 431 | Sequenced Collections
+Introduce new interfaces to represent collections with a defined encounter order. Each such collection has a well-defined first element, second element, and so forth, up to the last element. It also provides uniform APIs for accessing its first and last elements, and for processing its elements in reverse order.
+
+### 451 | Prepare to Disallow the Dynamic Loading of Agents
+Issue warnings when agents are loaded dynamically into a running JVM. These warnings prepare users for a future release that disallows the dynamic loading of agents by default in order to improve integrity by default. Serviceability tools that load agents at startup will not cause warnings to be issued in any release.
+
+### 453 | Structured Concurrency
+Simplify concurrent programming by introducing an API for structured concurrency. Structured concurrency treats groups of related tasks running in different threads as a single unit of work, thereby streamlining error handling and cancellation, improving reliability, and enhancing observability.
+
+### 458 | Launch Multi-File Source-Code Programs
+Enhance the java application launcher to be able to run a program supplied as multiple files of Java source code. This makes the transition from small programs to larger ones more gradual, enabling developers to choose whether and when to configure a build tool.
+
+### 484 | Class-File API
+Provide a standard API for parsing, generating, and transforming Java class files.
